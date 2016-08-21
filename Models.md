@@ -1,6 +1,6 @@
 # Document models
 
-### Article (na taksen nacin lahko spismo nacrt nasega objekta)
+### Article (na takšen način lahko spišemo načrt našega objekta)
 
 ```javascript
 {

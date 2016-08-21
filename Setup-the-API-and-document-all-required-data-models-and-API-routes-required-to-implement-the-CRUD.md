@@ -14,7 +14,7 @@ $npm i cors -S            - if we have two different domains (on one domain we h
                             want to send request from CMS on API, we need to have CORS (cross-origin request).
 ```
 
-## START
+## FOLDERS & FILES
 
 *folder: RESOURCES  (inside I'll have ARTICLES, PROJECTS, MOVIES, ....)
 

@@ -1,6 +1,6 @@
-## INSTALLATION
+## INSTALLATION in API folder
 ```
-$npm init                 - In **API **folder. Creates: package.json, all dependencies of app are inside
+$npm init                 - Creates: package.json, all dependencies of app are inside
 
 $npm i express -S         - Framework for routes
 

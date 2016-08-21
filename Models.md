@@ -1,10 +1,10 @@
 # Document models
 
-### Article (na takšen način lahko spišemo načrt našega objekta)
-
 * s tem definiramo tip podatka, tip dokumenta, ki ga želimo shraniti
 * temu rečemo Mongodb collection (primer: article collection)
 * samo stvari, ki jih tukaj definiramo, lahko potem shranimo v bazo
+
+### Article (na takšen način lahko spišemo načrt našega objekta)
 
 ```javascript
 {

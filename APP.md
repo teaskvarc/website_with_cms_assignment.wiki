@@ -1,4 +1,4 @@
-### APP
+### INSTALLATION in APP folder
 
 ```
 $ yo cg-angular                         (select: UI-router)

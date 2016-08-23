@@ -11,7 +11,9 @@ $yo cg-angular:partial home
 $yo cg-angular:partial projects
 $yo cg-angular:partial articles
 $yo cg-angular:partial account
-yo cg-angular:partial new-project
+$yo cg-angular:partial new-project
+$yo cg-angular:partial edit-project
+
 
 ```
 ```

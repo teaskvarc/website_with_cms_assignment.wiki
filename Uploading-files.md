@@ -23,10 +23,9 @@ const upload      = multer({ dest: 'uploads/' });
 https://github.com/danialfarid/ng-file-upload
 
 #### Instalation APP:
-
-'''
+```
 $bower install ng-file-upload --save
-'''
+```
 * in index.html add:
 ```
  <script src="bower_components/ng-file-upload/ng-file-upload-all.min.js"></script>

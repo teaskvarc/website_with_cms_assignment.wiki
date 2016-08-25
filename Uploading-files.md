@@ -8,12 +8,19 @@ https://github.com/expressjs/multer
 $npm install --save multer 
 ```
 
-in: project/routes.js
+* need to add new folder:                UPLOADS
+* in server.js add:                      server.use('/uploads', express.static('./uploads'));
+* in project/routes.js add:
 
 ```
 const multer    = require('multer');
 const upload      = multer({ dest: 'uploads/' });
 ```
+
+
+### Source
+
+https://github.com/danialfarid/ng-file-upload
 
 #### Instalation APP:
 
@@ -21,5 +28,10 @@ const upload      = multer({ dest: 'uploads/' });
 $bower install ng-file-upload --save
 '''
 * in index.html add:
-
+```
  <script src="bower_components/ng-file-upload/ng-file-upload-all.min.js"></script>
+```
+* in edit-project add button:
+```
+<div class="button" ngf-select="upload($file)">Upload on file select</div>
+```

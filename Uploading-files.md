@@ -5,16 +5,24 @@ https://github.com/expressjs/multer
 #### Instalation API:
  
 ```
-$npm install --save multer 
+$ npm install --save multer
+$ npm install serve-index 
+$ npm install crypto
+$ npm install mime
 ```
 
 * need to add new folder:                UPLOADS
-* in server.js add:                      server.use('/uploads', express.static('./uploads'));
-* in project/routes.js add:
+* in server.js add:                      
+                             const serveIndex        = require('serve-index');
 
+                                       server.use('/uploads', serveIndex('./uploads', { 'icons':true}));
+                                       server.use('/uploads', express.static('./uploads'));
+
+* in project/routes.js add:
 ```
 const multer    = require('multer');
 const upload      = multer({ dest: 'uploads/' });
+
 ```
 
 

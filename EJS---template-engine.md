@@ -1,10 +1,17 @@
 ### API
 
-* ustvarimo mapo za ejs templates:      VIEWS
+* ustvarim mapo za ejs templates:           VIEWS
+* ustvarim mapo za mapi CSS in JS           STATIC
 
 ```
 $ npm install ejs -S
-$ npm install request -S            Da olajša ustvarjanje requestov kamorkoli
 
+```
 
+#### server.js
+
+```javascript
+
+server.set('view engine', 'ejs');
+server.use('/static', express.static('static'));
 ```

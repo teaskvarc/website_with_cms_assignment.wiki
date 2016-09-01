@@ -2,7 +2,7 @@
 http://momentjs.com/ 
 ```
 
-* To knjiznico sem uporabila, da se mi datum lepse prikazuje na speltni strani.
+* To knjiznico sem uporabila, da se mi datum lepse prikazuje na spletni strani.
 * vstavila v ejs template
 
 
